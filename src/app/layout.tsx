@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 
 import { CartProvider } from "../components/header/CartContext";
 import { WishlistProvider } from "../components/header/WishlistContext";
@@ -83,6 +84,7 @@ export default function RootLayout({
             </WishlistProvider>
           </CompareProvider>
         </TranslationProvider>
+        <Analytics />
       </body>
     </html>
   );
